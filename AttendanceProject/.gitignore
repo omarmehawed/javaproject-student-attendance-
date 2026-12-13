@@ -1,0 +1,11 @@
+out/
+*.class
+.idea/
+.vscode/
+nbproject/
+*.iml
+*.log
+*.zip
+report.txt
+Thumbs.db
+.DS_Store

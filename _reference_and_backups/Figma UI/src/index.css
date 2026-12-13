@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: Arial, Helvetica, sans-serif;
+  --color-navy: #102A43;
+  --color-blue: #2563EB;
+  --color-darkblue: #173B67;
+  --color-teal: #18A6A6;
+  --color-workspace: #F4F7FB;
+  --color-ink: #1E293B;
+  --color-muted: #64748B;
+  --color-line: #E2E8F0;
+  --color-present: #16A34A;
+  --color-present-tint: #DCFCE7;
+  --color-absent: #DC2626;
+  --color-warning: #D97706;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body { @apply bg-workspace font-sans text-sm text-ink; }
+  button:not(:disabled), select { cursor: pointer; }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

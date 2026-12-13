@@ -1,0 +1,10 @@
+{
+  "description": "Helps university administrators and teachers manage students, courses, class sessions, and attendance, with clear reports to identify students at risk.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
